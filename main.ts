@@ -21,7 +21,8 @@ Steps
 4. Flip the whole thing in one go. Lay the cheese on one slice, fold the overhanging egg in, then fold the other slice on top.
 5. Cook 1 min per side until golden and the cheese melts. Halve, add hot sauce, eat.
 
-Protein: about 35 g per serving (eggs 19 g, bread 8 g, cheddar 7 g, peas 2 g).`;
+Protein: about 35 g per serving (eggs 19 g, bread 8 g, cheddar 7 g, peas 2 g).
+Cost: about $1.60.`;
 
 const MAX_CHARS = 1000;
 
