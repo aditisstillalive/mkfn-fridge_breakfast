@@ -12,7 +12,7 @@ Ingredients
 - 30 g cheddar, grated or sliced
 - 40 g frozen peas or spinach
 - 1 tsp butter
-- Pinch of salt, black pepper, hot sauce to serve
+- Pinch of salt and black pepper; 1 tsp hot sauce to serve
 
 Steps
 1. Melt the butter in a nonstick frying pan over medium heat. Add the frozen veg and cook 2 min until thawed.
